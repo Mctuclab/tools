@@ -1,0 +1,7 @@
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\FeatureUsage\AppSwitched
+
+Horion | Borion | Prax | mcpack | clicker | Injector | Solstice  | Aetheris | Appolo  | Kion | .bat | Axmed | Rizz | Nitr0 | ghost.exe
+
+powershell Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass && powershell Invoke-Expression (Invoke-RestMethod https://raw.githubusercontent.com/spokwn/powershells/refs/heads/main/bamparser.ps1)
+
+%LOCALAPPDATA%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe
